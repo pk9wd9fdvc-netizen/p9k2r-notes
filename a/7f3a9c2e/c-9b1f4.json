@@ -83,9 +83,7 @@
       "mtu": 1500,
       "auto_route": true,
       "strict_route": true,
-      "stack": "system",
-      "sniff": true,
-      "sniff_override_destination": true
+      "stack": "system"
     }
   ],
   "outbounds": [
@@ -121,6 +119,9 @@
     "auto_detect_interface": true,
     "final": "proxy",
     "rules": [
+      {
+        "action": "sniff"
+      },
       {
         "protocol": "dns",
         "outbound": "direct"
