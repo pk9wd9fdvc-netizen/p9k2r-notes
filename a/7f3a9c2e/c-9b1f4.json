@@ -1,0 +1,76 @@
+{
+ "log": {
+  "level": "warn",
+  "timestamp": true
+ },
+ "dns": {
+  "servers": [
+   {
+    "type": "udp",
+    "tag": "local",
+    "server": "223.5.5.5"
+   },
+   {
+    "type": "tls",
+    "tag": "remote",
+    "server": "8.8.8.8",
+    "detour": "proxy"
+   }
+  ],
+  "final": "remote",
+  "strategy": "ipv4_only"
+ },
+ "inbounds": [
+  {
+   "type": "tun",
+   "tag": "tun-in",
+   "address": [
+    "172.19.0.1/30",
+    "fd00::1/126"
+   ],
+   "mtu": 1500,
+   "auto_route": true,
+   "strict_route": true,
+   "stack": "system"
+  }
+ ],
+ "outbounds": [
+  {
+   "type": "vmess",
+   "tag": "proxy",
+   "server": "lanes-ottawa-struggle-leading.trycloudflare.com",
+   "server_port": 443,
+   "uuid": "A60AF528-CC8F-419C-9B2C-F1A81BCFCA96",
+   "security": "aes-128-gcm",
+   "alter_id": 0,
+   "transport": {
+    "type": "ws",
+    "path": "/gw",
+    "headers": {
+     "Host": "lanes-ottawa-struggle-leading.trycloudflare.com"
+    },
+    "max_early_data": 2048,
+    "early_data_header_name": "Sec-WebSocket-Protocol"
+   },
+   "tls": {
+    "enabled": true,
+    "server_name": "lanes-ottawa-struggle-leading.trycloudflare.com"
+   },
+   "domain_resolver": "local"
+  },
+  {
+   "type": "direct",
+   "tag": "direct"
+  }
+ ],
+ "route": {
+  "auto_detect_interface": true,
+  "final": "proxy",
+  "rules": [
+   {
+    "protocol": "dns",
+    "outbound": "direct"
+   }
+  ]
+ }
+}
