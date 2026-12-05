@@ -18,7 +18,59 @@
       }
     ],
     "final": "remote",
-    "strategy": "ipv4_only"
+    "strategy": "ipv4_only",
+    "rules": [
+      {
+        "domain_suffix": [
+          "douyin.com",
+          "douyinvod.com",
+          "douyinpic.com",
+          "douyinlive.com",
+          "iesdouyin.com",
+          "amemv.com",
+          "snssdk.com",
+          "toutiao.com",
+          "ixigua.com",
+          "weixin.qq.com",
+          "wechat.com",
+          "qq.com",
+          "qpic.cn",
+          "myqcloud.com",
+          "taobao.com",
+          "tmall.com",
+          "alicdn.com",
+          "alipay.com",
+          "alipayobjects.com",
+          "taobaoacc.com",
+          "jd.com",
+          "360buyimg.com",
+          "pinduoduo.com",
+          "yangkeduo.com",
+          "bilibili.com",
+          "bilivideo.com",
+          "hdslb.com",
+          "iqiyi.com",
+          "iqiyipic.com",
+          "v.qq.com",
+          "qqmusic.qq.com",
+          "xiaohongshu.com",
+          "xhscdn.com",
+          "weibo.com",
+          "weibocdn.com",
+          "amap.com",
+          "autonavi.com",
+          "meituan.com",
+          "dianping.com",
+          "ctrip.com",
+          "didi.com",
+          "kuaishou.com",
+          "gifshow.com",
+          "kwaicdn.com",
+          "cn"
+        ],
+        "server": "local"
+      }
+    ]
   },
   "inbounds": [
     {
@@ -31,7 +83,9 @@
       "mtu": 1500,
       "auto_route": true,
       "strict_route": true,
-      "stack": "system"
+      "stack": "system",
+      "sniff": true,
+      "sniff_override_destination": true
     }
   ],
   "outbounds": [
@@ -116,7 +170,8 @@
           "didi.com",
           "kuaishou.com",
           "gifshow.com",
-          "kwaicdn.com"
+          "kwaicdn.com",
+          "cn"
         ],
         "outbound": "direct"
       }
