@@ -90,7 +90,7 @@
     {
       "type": "vmess",
       "tag": "proxy",
-      "server": "lanes-ottawa-struggle-leading.trycloudflare.com",
+      "server": "psi-newspapers-walls-ruled.trycloudflare.com",
       "server_port": 443,
       "uuid": "A60AF528-CC8F-419C-9B2C-F1A81BCFCA96",
       "security": "aes-128-gcm",
@@ -99,14 +99,14 @@
         "type": "ws",
         "path": "/gw",
         "headers": {
-          "Host": "lanes-ottawa-struggle-leading.trycloudflare.com"
+          "Host": "psi-newspapers-walls-ruled.trycloudflare.com"
         },
         "max_early_data": 2048,
         "early_data_header_name": "Sec-WebSocket-Protocol"
       },
       "tls": {
         "enabled": true,
-        "server_name": "lanes-ottawa-struggle-leading.trycloudflare.com"
+        "server_name": "psi-newspapers-walls-ruled.trycloudflare.com"
       },
       "domain_resolver": "local"
     },
