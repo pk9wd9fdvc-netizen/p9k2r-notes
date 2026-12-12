@@ -90,7 +90,7 @@
   {
    "type": "vmess",
    "tag": "proxy",
-   "server": "capable-synthetic-internet-increasing.trycloudflare.com",
+   "server": "bargains-wales-email-warning.trycloudflare.com",
    "server_port": 443,
    "uuid": "A60AF528-CC8F-419C-9B2C-F1A81BCFCA96",
    "security": "aes-128-gcm",
@@ -99,12 +99,12 @@
     "type": "ws",
     "path": "/gw",
     "headers": {
-     "Host": "capable-synthetic-internet-increasing.trycloudflare.com"
+     "Host": "bargains-wales-email-warning.trycloudflare.com"
     }
    },
    "tls": {
     "enabled": true,
-    "server_name": "capable-synthetic-internet-increasing.trycloudflare.com",
+    "server_name": "bargains-wales-email-warning.trycloudflare.com",
     "alpn": [
      "http/1.1"
     ]
